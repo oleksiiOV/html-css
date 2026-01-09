@@ -4,6 +4,7 @@ body {
     padding: 0;
     background-color: #f9f9f9;
     color: #333;
+    transition: background-color 0.5s ease; 
 }
 
 header {
@@ -26,8 +27,7 @@ main {
     padding: 20px;
 }
 
-.destination,
-.about {
+.destination {
     margin-bottom: 30px;
 }
 
@@ -43,4 +43,5 @@ footer {
     text-align: center;
     padding: 10px;
     border-top: 1px solid #ccc;
+    margin-top: 20px;
 }
